@@ -26,5 +26,7 @@
 * git reset HEAD .
 
 ***
+* https://www.infoworld.com/article/3205884/20-tips-for-mastering-git-and-github.html
+***
 
 * java -jar jenkins.war --httpPort=8086
