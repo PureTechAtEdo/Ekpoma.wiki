@@ -1,0 +1,1 @@
+* https://www.infoworld.com/article/3446957/how-to-work-with-static-files-in-aspnet-core.html
