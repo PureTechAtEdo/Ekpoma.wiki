@@ -1,1 +1,11 @@
+* https://www.infoworld.com/category/microsoft-net/
 * https://www.infoworld.com/article/3446957/how-to-work-with-static-files-in-aspnet-core.html
+* https://www.infoworld.com/article/3390218/how-to-upload-files-in-aspnet-core-mvc.html
+* https://www.infoworld.com/article/3411563/how-to-work-with-session-state-in-aspnet-core.html
+* https://www.infoworld.com/article/3449898/how-to-work-with-cookies-in-aspnet-core.html
+* https://www.infoworld.com/article/3406800/more-advanced-automapper-examples-in-net-core.html
+* https://www.infoworld.com/article/3404472/how-to-write-efficient-controllers-in-aspnet-core.html
+* https://www.infoworld.com/article/3403346/how-to-use-async-and-await-in-net-core.html
+* https://www.infoworld.com/article/3400084/how-to-use-swagger-in-aspnet-core.html
+* https://www.infoworld.com/article/3391960/how-not-to-use-interfaces-in-c.html
+* https://www.infoworld.com/article/3451577/10-picky-reasons-to-choose-aws-azure-or-google-cloud.html
