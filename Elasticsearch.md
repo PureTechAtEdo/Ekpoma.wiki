@@ -1,0 +1,1 @@
+* https://miroslavpopovic.com/posts/2018/07/elasticsearch-with-aspnet-core-and-docker
