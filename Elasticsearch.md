@@ -1,4 +1,5 @@
 * https://www.docker.elastic.co/
+* https://www.elastic.co/cloud/
 * https://miroslavpopovic.com/posts/2018/07/elasticsearch-with-aspnet-core-and-docker
 * https://www.toptal.com/dot-net/elasticsearch-dot-net-developers
 * https://github.com/yohney/elastic-net-example
