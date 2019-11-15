@@ -4,3 +4,6 @@
 * https://www.infoworld.com/article/3453440/github-unveils-native-ios-and-android-clients.html
 * https://github.com/mobile
 * https://github.com/mobile/beta
+* https://github.com/features
+* https://github.com/features/actions
+* https://github.com/marketplace
