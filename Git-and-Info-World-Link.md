@@ -10,3 +10,11 @@
 * https://github.com/marketplace?type=actions
 * https://github.com/marketplace/actions/github-action-for-maven-jdk-11
 * https://github.com/marketplace/actions/net-core-cli
+
+***
+
+* https://help.github.com/en/actions/automating-your-workflow-with-github-actions
+* https://help.github.com/en/actions/automating-your-workflow-with-github-actions/workflow-syntax-for-github-actions
+* https://github.com/sdras/awesome-actions
+* https://github.com/actions/example-services
+* https://github.com/actions/starter-workflows
