@@ -1,3 +1,4 @@
+* https://www.infoworld.com/article/3444198/the-best-open-source-software-of-2019.html#slide9
 * https://www.infoworld.com/article/3453397/openjdk-repo-migration-to-github-gains-steam.html
 * https://www.infoworld.com/article/3267565/what-is-github-more-than-git-version-control-in-the-cloud.html
 * https://www.infoworld.com/article/3453236/pulumi-infrastructure-as-code-tool-adds-net-language-support.html
