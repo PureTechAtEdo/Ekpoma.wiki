@@ -19,3 +19,13 @@
 * https://github.com/sdras/awesome-actions
 * https://github.com/actions/example-services
 * https://github.com/actions/starter-workflows
+
+***
+
+* https://www.infoworld.com/article/3453319/how-to-get-started-with-kibana.html?upd=1574156679964
+* https://www.infoworld.com/article/3453684/what-is-the-net-framework-microsofts-answer-to-java.html
+* https://www.infoworld.com/article/3453659/how-to-handle-exceptions-in-asynchronous-code-in-c.html
+* https://www.infoworld.com/article/3268073/what-is-kubernetes-your-next-application-platform.html
+* https://www.infoworld.com/article/3204171/what-is-docker-the-spark-for-the-container-revolution.html
+* https://www.infoq.com/news/2019/11/automated-testing-infrastructure/
+* https://docs.microsoft.com/en-us/dotnet/standard/net-standard
