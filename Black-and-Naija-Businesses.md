@@ -3,3 +3,4 @@
 * https://techpoint.africa/
 * https://operapay.com/
 * https://paystack.com/
+* https://www.pulse.ng/bi
