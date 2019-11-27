@@ -4,3 +4,5 @@
 * https://operapay.com/
 * https://paystack.com/
 * https://www.pulse.ng/bi
+* https://www.datasciencenigeria.org/
+* https://softcom.ng/
